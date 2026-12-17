@@ -42,7 +42,7 @@ def index():
     return render_template('index.html', books=books)
 
 
-# Add a new book
+# Add a new Book
 @app.route('/add', methods=['GET', 'POST'])
 def add():
     if request.method == 'POST':
