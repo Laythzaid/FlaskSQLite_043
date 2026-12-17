@@ -94,7 +94,7 @@ def edit(id):
     conn.close()
     return render_template('edit.html', book=book)
 
-# Delete a book
+# Delete a Book
 @app.route('/delete/<int:id>')
 def delete(id):
     conn = connectdb()
