@@ -62,7 +62,7 @@ def add():
     return render_template('add.html')
 
 
-# Edit an existing book
+# Edit an existing Book
 
 @app.route('/edit/<int:id>', methods=['GET', 'POST'])
 def edit(id):
